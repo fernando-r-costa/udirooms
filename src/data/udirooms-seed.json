@@ -1,0 +1,58 @@
+{
+  "listings": [
+    {
+      "id": "listing-1",
+      "title": "Quarto individual - República Santa Mônica",
+      "price": "R$ 850/mês",
+      "location": "Santa Mônica, 5 min da UFU",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=80",
+      "type": "Quarto individual",
+      "badges": ["Wi-Fi", "Mobiliado", "Próximo ao campus"]
+    },
+    {
+      "id": "listing-2",
+      "title": "Apartamento mobiliado próximo ao Umuarama",
+      "price": "R$ 1.450/mês",
+      "location": "Umuarama, Uberlândia",
+      "image": "https://images.unsplash.com/photo-1502672023488-70e25813eb80?w=1200&q=80",
+      "type": "Apartamento inteiro",
+      "badges": ["2 quartos", "Garagem", "Condomínio incluso"]
+    },
+    {
+      "id": "listing-3",
+      "title": "Vaga compartilhada - casa feminina",
+      "price": "R$ 520/mês",
+      "location": "Saraiva, perto do Campus Glória",
+      "image": "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1200&q=80",
+      "type": "Quarto compartilhado",
+      "badges": ["Casa feminina", "Internet", "Cozinha equipada"]
+    },
+    {
+      "id": "listing-4",
+      "title": "Studio funcional para estudante",
+      "price": "R$ 1.200/mês",
+      "location": "Centro, Uberlândia",
+      "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?w=1200&q=80",
+      "type": "Studio",
+      "badges": ["Mobiliado", "Banheiro privativo", "Entrada independente"]
+    },
+    {
+      "id": "listing-5",
+      "title": "República mista com 4 vagas",
+      "price": "R$ 680/mês",
+      "location": "Tibery, Uberlândia",
+      "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1200&q=80",
+      "type": "República",
+      "badges": ["4 vagas", "Área de estudo", "Lavanderia"]
+    },
+    {
+      "id": "listing-6",
+      "title": "Casa perto da UFU com suíte",
+      "price": "R$ 980/mês",
+      "location": "Santa Mônica, Uberlândia",
+      "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80",
+      "type": "Casa",
+      "badges": ["Suíte", "Pet friendly", "2 min da UFU"]
+    }
+  ]
+}
